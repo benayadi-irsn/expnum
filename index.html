@@ -4,7 +4,7 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>EXPNUM — Expertise numérique &amp; sûreté nucléaire | V7.6</title>
+<title>EXPNUM — Expertise numérique &amp; sûreté nucléaire | V7.8</title>
 <meta content="EXPNUM expertise numérique sûreté nucléaire MBSE SysML PLM continuité numérique ASNR DERT" name="claude:search"/>
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c0e26);--ink:light-dark(#1d2035,#e6e8f5);--mut:light-dark(#555a72,#aab0c9);--hd:light-dark(#0A0096,#c3caff);--blue:light-dark(#0068cc,#6db8ff);--pale:light-dark(#eef4fc,#161b45);--pale2:light-dark(#f6f9fe,#12163a);--line:light-dark(#d4dcee,#2c3266);--coral:light-dark(#b93d27,#ff8f7b);--coralbg:light-dark(#fff1ec,#3a1d1a);--band:light-dark(#e6f4fd,#131c4a);--navy:#0A0096;--card:light-dark(#ffffff,#141836)}
@@ -145,12 +145,12 @@ sup a{text-decoration:none;font-size:12px;font-weight:700}
 <nav aria-label="Parties du site" class="mainnav">
 <a data-part="essentiel" href="#essentiel">L’essentiel</a><a data-part="projet" href="#projet">Le projet</a><a data-part="fiches" href="#fiches">Fiches notions</a><a data-part="contexte" href="#contexte">Contexte externe</a><a data-part="annexes" href="#annexes">Annexes</a>
 </nav>
-<button aria-label="Ouvrir les questions fréquentes" class="xhelp xhelp-main" data-faq="" title="Questions fréquentes" type="button">?</button><button aria-pressed="false" class="exp-layout" id="exp-layout" title="Basculer entre largeur adaptative et lecture standard" type="button">Largeur adaptative</button></div>
+<button aria-label="Ouvrir les questions fréquentes" class="xhelp xhelp-main" data-faq="" title="Questions fréquentes" type="button">?</button></div>
 <nav aria-label="Sections du projet" class="subnav"><a href="#synthese">Synthèse</a><a href="#pourquoi">Pourquoi EXPNUM</a><a href="#filiation">Filiation de la démonstration</a><a href="#cas-usage">Cas d’usage</a><a href="#objectifs">Objectifs</a><a href="#technique">Focus technique</a><a href="#acces">Au-delà de l’accès aux outils</a><a href="#travaux">Travaux engagés</a><a href="#inter-directions">Inter-directions</a><a href="#trajectoire">Trajectoire</a><a href="#moyens">Moyens</a><a href="#evaluation">Risques et réussite</a><a href="#suites">Suites proposées</a><a href="#conclusion">Conclusion</a></nav>
 </header>
 <main>
 <section class="ess" id="essentiel">
-<p class="dt">Document de travail · V7.6 · décembre 2026</p>
+<p class="dt">Document de travail · V7.8 · décembre 2026</p>
 <h1>EXPNUM — Expertise numérique &amp; sûreté nucléaire</h1>
 <p class="lead"><strong>Préparer l’expertise en sûreté nucléaire aux évolutions de l’ingénierie numérique et de l’ingénierie système des industriels de la filière nucléaire.</strong> EXPNUM vise à comprendre leurs chaînes de production des éléments de la démonstration de sûreté et à développer les capacités nécessaires à leur exploitation dans l’instruction-expertise.</p>
 <div class="xhero"><div class="xhero-text"><div class="br">
@@ -776,7 +776,6 @@ sup a{text-decoration:none;font-size:12px;font-weight:700}
 <tr><td>CAO</td><td>Conception assistée par ordinateur.</td></tr>
 <tr><td>Continuité numérique</td><td>Conservation des identités, du sens, des relations, de la configuration et de la provenance au travers des outils et étapes.</td></tr>
 <tr><td>DERT</td><td>Direction de l’expertise, de la recherche et d’appui à l’autorité technique.</td></tr>
-<tr><td>DNUM</td><td>Direction compétente pour les moyens et architectures numériques ; dénomination et responsabilités précises à confirmer dans le cadrage.</td></tr>
 <tr><td>EIP</td><td>Élément important pour la protection.</td></tr>
 <tr><td>INB</td><td>Installation nucléaire de base.</td></tr>
 <tr><td>Interopérabilité</td><td>Capacité à échanger et exploiter des données en préservant les informations et le sens nécessaires à l’usage.</td></tr>
@@ -947,14 +946,14 @@ main .band>.w,main .space>.w{max-width:none;width:100%;margin-inline:auto}main .
 </style><script id="expnum-v7-network">(()=>{for(const root of document.querySelectorAll('[data-network]')){const buttons=[...root.querySelectorAll('[data-case]')],items=[...root.querySelectorAll('[data-cases]')],details=[...root.querySelectorAll('[data-detail]')];function set(k){root.dataset.active=k;buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.case===k)));items.forEach(el=>el.classList.toggle('net-on',k!=='all'&&(el.dataset.cases||'').split(' ').includes(k)));details.forEach(el=>el.hidden=el.dataset.detail!==k)}buttons.forEach(b=>b.addEventListener('click',()=>set(b.dataset.case)));set('all')}})();</script><style>
 /* V7.2 — hiérarchie éditoriale et disposition adaptative */
 :root{--content-width:clamp(1120px,91vw,2560px);--pad:max(24px,calc((100% - var(--content-width))/2));--exec-blue:#174b88;--exec-teal:#087d75;--exec-shadow:0 6px 22px #14366610}
-:root[data-reading="standard"]{--content-width:1320px}
+@media(max-width:1649px){:root{--content-width:1320px}}
 main .band>.w,main .space>.w{width:100%;max-width:none;min-width:0}
 main .adaptive-prose{margin:0 0 17px;max-width:none;min-width:0}
 main .adaptive-prose p,main .adaptive-prose ul,main .adaptive-prose ol{max-width:none!important;margin:0 0 12px}
 main .adaptive-prose p{text-align:justify;hyphens:auto}
 main .adaptive-prose ul,main .adaptive-prose ol{break-inside:avoid;text-align:left}
-.exp-layout,.exp-full{border:1px solid var(--line);border-radius:6px;color:var(--hd);background:var(--card);cursor:pointer;font:600 13px Arial;padding:8px 10px;flex:none;white-space:nowrap}
-.exp-full{padding:4px 8px;font-size:19px;line-height:1.15;align-self:flex-start}.exp-layout:hover,.exp-full:hover{background:var(--pale)}
+.exp-full{border:1px solid var(--line);border-radius:6px;color:var(--hd);background:var(--card);cursor:pointer;font:600 13px Arial;padding:8px 10px;flex:none;white-space:nowrap}
+.exp-full{padding:4px 8px;font-size:19px;line-height:1.15;align-self:flex-start}.exp-full:hover{background:var(--pale)}
 .net-heading>.xhelp,.xmodel-head>.xhelp{margin-left:auto}.net-heading .sys-intro{flex:1}.net-block:fullscreen,.xmodel:fullscreen{overflow:auto;background:var(--bg);padding:clamp(16px,3vw,48px);margin:0;border:0;border-radius:0;display:flex;flex-direction:column;justify-content:center}.net-block:fullscreen .net-scroll{max-height:78vh}.net-block:fullscreen .exp-network{max-height:75vh;width:100%;min-width:0}.xmodel:fullscreen .xcanvas{height:65vh;flex:none}.xhero .xmodel:fullscreen{position:fixed;top:0}
 #synthese{background:linear-gradient(180deg,var(--bg) 0%,var(--pale2) 100%);padding-block:clamp(30px,3.8vw,60px)}
 #synthese h3,#synthese h4{margin:0;line-height:1.25;text-transform:none;font-family:Arial,Helvetica,sans-serif}
@@ -966,18 +965,18 @@ main .adaptive-prose ul,main .adaptive-prose ol{break-inside:avoid;text-align:le
 .ex-cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.ex-case{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--card);box-shadow:var(--exec-shadow);display:grid;grid-template-columns:1fr;align-items:start}.ex-case-copy{padding:18px 20px 12px}.ex-tag{color:#17659f}.ex-tag.teal{color:var(--exec-teal)}.ex-case h4,.ex-capabilities h4,.ex-ask h4{font-size:clamp(18px,1.15vw,23px);margin-bottom:8px!important}.ex-case a,.ex-strategy a,.ex-outlook a{font-size:14px;font-weight:700;text-decoration:none}.ex-case a:hover,.ex-strategy a:hover,.ex-outlook a:hover{text-decoration:underline}.ex-art{padding:0 12px 12px;align-self:center;min-width:0}.ex-art svg{display:block;width:100%;height:auto;min-width:0!important;max-height:240px;background:#f4f8fc;border-radius:8px}.ex-graph svg{background:#f1f7fa;padding:5px;max-height:240px}
 .ex-capabilities{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.ex-capabilities article{border:1px solid var(--line);border-top:4px solid #176cab;border-radius:8px;background:var(--card);padding:16px 18px;box-shadow:var(--exec-shadow)}.ex-capabilities article:nth-child(2){border-top-color:#16837f}.ex-capabilities article:nth-child(3){border-top-color:#9c723c}.ex-cap-icon{float:right;font-size:27px;font-weight:700;line-height:1;color:var(--blue);margin-left:8px}.ex-capabilities p{margin:0!important}
 .ex-strategy{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}.ex-strategy article{border-radius:10px;padding:20px 22px;background:var(--card);border:1px solid var(--line);box-shadow:var(--exec-shadow)}.ex-strategy h3,.ex-outlook h3{font-size:clamp(21px,1.3vw,27px);margin-bottom:10px!important}.ex-strategy .ex-dert{background:#e8f4f2;color:#12383a;border-color:#c3e3dc}.ex-dert h3,.ex-dert a,.ex-dert .ex-kicker{color:#125d61!important}.ex-outlook{display:grid;grid-template-columns:1.3fr 1fr;gap:20px;margin-top:18px;padding:20px 22px;background:var(--card);border:1px solid var(--line);border-radius:10px}.ex-ask{background:var(--pale);border-left:4px solid #0068cc;padding:15px 18px;border-radius:0 7px 7px 0}
-@media(min-width:1650px){:root:not([data-reading="standard"]) main .adaptive-prose{column-count:2;column-gap:clamp(28px,3vw,64px);column-rule:1px solid var(--line)}:root:not([data-reading="standard"]) main .band>.w>p:not(.key):not(.note):not(.warn):not(.src){text-align:left}:root:not([data-reading="standard"]) .ex-case{grid-template-columns:1fr 1.05fr;align-items:center}:root:not([data-reading="standard"]) .ex-art{padding:12px 12px 12px 0}:root:not([data-reading="standard"]) .ex-art svg{max-height:280px}:root:not([data-reading="standard"]) .compact .xcanvas{height:clamp(420px,27vw,650px)}:root:not([data-reading="standard"]) main .net-block .exp-network{max-height:850px}}
-@media(min-width:2200px){:root:not([data-reading="standard"]) main .band>.w{font-size:clamp(17px,.85vw,21px)}:root:not([data-reading="standard"]) main .band>.w>p,:root:not([data-reading="standard"]) main .adaptive-prose{line-height:1.7}:root:not([data-reading="standard"]) .ex-case-copy p,:root:not([data-reading="standard"]) .ex-capabilities p,:root:not([data-reading="standard"]) .ex-strategy p,:root:not([data-reading="standard"]) .ex-outlook p{font-size:clamp(17px,.85vw,21px)}:root:not([data-reading="standard"]) .xhero .br p{font-size:18px}:root:not([data-reading="standard"]) .xhero .br h3{font-size:21px}}
-@media(max-width:1050px){.exp-layout{display:none}.ex-opening{grid-template-columns:1fr}.ex-shift{grid-template-columns:1fr 30px 1fr}.ex-case-copy{padding:15px}.ex-message{grid-template-columns:1fr;gap:6px}.ex-outlook{grid-template-columns:1fr}}
+@media(min-width:1650px){main .adaptive-prose{column-count:2;column-gap:clamp(28px,3vw,64px);column-rule:1px solid var(--line)}main .band>.w>p:not(.key):not(.note):not(.warn):not(.src){text-align:left}.ex-case{grid-template-columns:1fr 1.05fr;align-items:center}.ex-art{padding:12px 12px 12px 0}.ex-art svg{max-height:280px}.compact .xcanvas{height:clamp(420px,27vw,650px)}main .net-block .exp-network{max-height:850px}}
+@media(min-width:2200px){main .band>.w{font-size:clamp(17px,.85vw,21px)}main .band>.w>p,main .adaptive-prose{line-height:1.7}.ex-case-copy p,.ex-capabilities p,.ex-strategy p,.ex-outlook p{font-size:clamp(17px,.85vw,21px)}.xhero .br p{font-size:18px}.xhero .br h3{font-size:21px}}
+@media(max-width:1050px){.ex-opening{grid-template-columns:1fr}.ex-shift{grid-template-columns:1fr 30px 1fr}.ex-case-copy{padding:15px}.ex-message{grid-template-columns:1fr;gap:6px}.ex-outlook{grid-template-columns:1fr}}
 @media(max-width:700px){:root{--pad:15px}.ex-cases,.ex-capabilities,.ex-strategy{grid-template-columns:1fr}.ex-statement{padding:16px}.ex-shift{padding:12px;gap:4px;grid-template-columns:1fr 20px 1fr}.ex-small-title{font-size:13px}.ex-papers{transform:scale(.8);margin:-8px}.ex-shift-arrow{font-size:22px}.ex-message{padding:15px}.ex-message strong{font-size:18px}.ex-strategy article,.ex-outlook{padding:15px}.ex-art svg{max-height:230px}.exp-full{font-size:16px}.adaptive-prose p{text-align:left!important;hyphens:none!important}}
 @media(prefers-color-scheme:dark){.ex-dert{background:#173b40!important;border-color:#34646b!important;color:#e3f2f2!important}.ex-dert h3,.ex-dert a,.ex-dert .ex-kicker{color:#9fe0d6!important}.ex-tag.teal{color:#78c5bc}}
-</style><script>(()=>{const root=document.documentElement,b=document.getElementById('exp-layout');function mode(standard){root.dataset.reading=standard?'standard':'adaptive';b.setAttribute('aria-pressed',String(standard));b.textContent=standard?'Lecture standard':'Largeur adaptative'}b.addEventListener('click',()=>mode(root.dataset.reading!=='standard'));mode(false);document.querySelectorAll('.exp-full').forEach(button=>{const panel=button.closest('.net-block,.xmodel');if(!panel.requestFullscreen){button.hidden=true;return;}button.addEventListener('click',async()=>{try{if(document.fullscreenElement===panel)await document.exitFullscreen();else await panel.requestFullscreen()}catch(e){button.title='Plein écran non autorisé par le navigateur'}});document.addEventListener('fullscreenchange',()=>{let on=document.fullscreenElement===panel;button.textContent=on?'×':'⛶';button.setAttribute('aria-label',on?'Quitter le plein écran':'Agrandir le visuel')})});})();</script><style id="expnum-v73-style">
-/* V7.6 — titre du projet et confort de lecture */
+</style><script>(()=>{document.querySelectorAll('.exp-full').forEach(button=>{const panel=button.closest('.net-block,.xmodel');if(!panel.requestFullscreen){button.hidden=true;return;}button.addEventListener('click',async()=>{try{if(document.fullscreenElement===panel)await document.exitFullscreen();else await panel.requestFullscreen()}catch(e){button.title='Plein écran non autorisé par le navigateur'}});document.addEventListener('fullscreenchange',()=>{let on=document.fullscreenElement===panel;button.textContent=on?'×':'⛶';button.setAttribute('aria-label',on?'Quitter le plein écran':'Agrandir le visuel')})});})();</script><style id="expnum-v73-style">
+/* V7.8 — titre du projet et confort de lecture */
 .top .brand{min-width:0}.top .tt{white-space:normal;line-height:1.28;max-width:390px;font-size:15px}.top .mainnav{min-width:0}.ess h1{max-width:38ch;text-transform:none;font-size:clamp(30px,3vw,49px)}
-@media (min-width:1051px) and (max-width:1500px){.top .r1{flex-wrap:wrap;column-gap:18px;row-gap:2px}.top .brand{flex:1 1 420px}.top .mainnav{order:3;flex:1 0 100%;margin-left:0;justify-content:center}.top .r1>.xhelp,.top .r1>.exp-layout{margin-left:0}}
+@media (min-width:1051px) and (max-width:1500px){.top .r1{flex-wrap:wrap;column-gap:18px;row-gap:2px}.top .brand{flex:1 1 420px}.top .mainnav{order:3;flex:1 0 100%;margin-left:0;justify-content:center}.top .r1>.xhelp{margin-left:0}}
 @media(max-width:1050px){.top .tt{display:none}.ess h1{font-size:clamp(28px,4.2vw,40px)}}
-@media(min-width:1650px){:root:not([data-reading="standard"]) main .adaptive-prose{column-width:640px;column-count:auto;column-gap:clamp(28px,3vw,64px)}:root:not([data-reading="standard"]) main .adaptive-prose p{break-inside:avoid}}
-@media(min-width:2200px){:root:not([data-reading="standard"]) main .adaptive-prose{column-width:760px;column-count:auto}}
+@media(min-width:1650px){main .adaptive-prose{column-width:640px;column-count:auto;column-gap:clamp(28px,3vw,64px)}main .adaptive-prose p{break-inside:avoid}}
+@media(min-width:2200px){main .adaptive-prose{column-width:760px;column-count:auto}}
 @media(max-width:700px){.ess h1{font-size:29px;max-width:100%}.ex-statement h3{font-size:24px}.ex-ask{padding:12px 14px}}
 
 #synthese .ex-autonomy{margin:12px 0 0;padding:12px 16px;border-left:3px solid #16837f;background:var(--card);border-radius:0 6px 6px 0;font-size:clamp(15px,1vw,19px)}
@@ -986,7 +985,7 @@ main .adaptive-prose ul,main .adaptive-prose ol{break-inside:avoid;text-align:le
 .ess h1{max-width:none;width:100%;text-wrap:wrap;font-size:clamp(22px,3vw,42px);line-height:1.15;letter-spacing:-.02em}
 @media(min-width:760px){.ess h1{white-space:nowrap}}
 @media(max-width:759px){.ess h1{white-space:normal;font-size:clamp(24px,4.4vw,32px)}}
-</style><style>/* V7.6 — titre et lisibilité des relations */
+</style><style>/* V7.8 — titre et lisibilité des relations */
 .ess h1{width:100%;max-width:none;line-height:1.15;letter-spacing:-.02em;font-size:clamp(22px,2.7vw,42px)}
 @media(min-width:760px){.ess h1{white-space:nowrap;overflow:visible}}
 @media(max-width:759px){.ess h1{white-space:normal;overflow-wrap:normal;font-size:clamp(24px,4.4vw,32px)}}
